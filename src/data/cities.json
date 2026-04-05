@@ -1,0 +1,194 @@
+[
+  {
+    "id": "marrakech",
+    "name": "Marrakech",
+    "description": "Known as the Red City, Marrakesh is an intoxicating mix of souks, spices, snake charmers, and stunning Moorish architecture.",
+    "images": [
+      "/images/marrakech-1.jpg",
+      "/images/marrakech-2.jpg",
+      "/images/marrakech-3.jpg"
+    ],
+    "attractions": [
+      "Jemaa el-Fnaa Square",
+      "Majorelle Garden",
+      "Koutoubia Mosque",
+      "Bahia Palace"
+    ],
+    "hotels": [
+        {
+            "name": "La Mamounia",
+            "image": "/images/hotel-marrakech.jpg",
+            "location": { "lat": 31.6223, "lng": -7.9972 },
+            "activities": ["Spa treatments", "Garden tours", "Fine dining", "Traditional Hammam"]
+        }
+    ]
+  },
+  {
+    "id": "fes",
+    "name": "Fes",
+    "description": "The cultural and spiritual heart of Morocco, famous for its colossal labyrinthine medina and ancient leather tanneries.",
+    "images": [
+      "/images/fes-1.jpg",
+      "/images/fes-2.jpg",
+      "/images/fes-3.jpg"
+    ],
+    "attractions": [
+      "Fes el Bali (Medina)",
+      "Chouara Tannery",
+      "Bou Inania Madrasa",
+      "Al-Attarine Madrasa"
+    ],
+    "hotels": [
+        {
+            "name": "Palais Faraj Suites & Spa",
+            "image": "/images/hotel-fes.jpg",
+            "location": { "lat": 34.0625, "lng": -4.9818 },
+            "activities": ["Medina walking tours", "Cooking classes", "Spa & Wellness", "Leather crafting workshops"]
+        }
+    ]
+  },
+  {
+    "id": "chefchaouen",
+    "name": "Chefchaouen",
+    "description": "The enchanting Blue Pearl, set in the Rif Mountains, breathtaking with its blue-washed buildings and relaxed atmosphere.",
+    "images": [
+      "/images/chefchaouen-1.jpg",
+      "/images/chefchaouen-2.jpg",
+      "/images/chefchaouen-3.jpg"
+    ],
+    "attractions": [
+      "The Blue Medina",
+      "Kasbah Museum",
+      "Ras El Maa Waterfall",
+      "Spanish Mosque Viewpoint"
+    ],
+    "hotels": [
+        {
+            "name": "Dar Echchaouen",
+            "image": "/images/hotel-chefchaouen.jpg",
+            "location": { "lat": 35.1688, "lng": -5.2638 },
+            "activities": ["Mountain hiking", "Photography tours", "Local market visits", "Mint tea tasting sessions"]
+        }
+    ]
+  },
+  {
+    "id": "casablanca",
+    "name": "Casablanca",
+    "description": "Morocco's chief port and commercial hub, a modern city featuring French colonial heritage and Moorish grandeur.",
+    "images": [
+      "/images/casablanca-1.jpg",
+      "/images/casablanca-2.jpg",
+      "/images/casablanca-3.jpg"
+    ],
+    "attractions": [
+      "Hassan II Mosque",
+      "The Corniche",
+      "Mohammed V Square",
+      "Morocco Mall"
+    ],
+    "hotels": [
+        {
+            "name": "Four Seasons Hotel Casablanca",
+            "image": "/images/hotel-casablanca.jpg",
+            "location": { "lat": 33.6064, "lng": -7.6698 },
+            "activities": ["Surfing classes", "City architectural tours", "Luxury shopping excursions", "Oceanfront dining"]
+        }
+    ]
+  },
+  {
+    "id": "tangier",
+    "name": "Tangier",
+    "description": "A fascinating white city set on the Strait of Gibraltar, acting as Europe's gateway to Africa with a rich artistic history.",
+    "images": [
+      "/images/tangier-1.jpg",
+      "/images/tangier-2.jpg",
+      "/images/tangier-3.jpg"
+    ],
+    "attractions": [
+      "Caves of Hercules",
+      "Kasbah of Tangier",
+      "Grand Socco",
+      "Cap Spartel"
+    ],
+    "hotels": [
+        {
+            "name": "El Minzah Hotel",
+            "image": "/images/hotel-tangier.jpg",
+            "location": { "lat": 35.7836, "lng": -5.8116 },
+            "activities": ["Strait of Gibraltar boat tours", "Artisan souk visits", "Historic writing retreat tours", "Camels on the beach"]
+        }
+    ]
+  },
+  {
+    "id": "rabat",
+    "name": "Rabat",
+    "description": "The elegant capital of Morocco, combining broad, tree-lined boulevards and ancient monumental landmarks overlooking the Atlantic.",
+    "images": [
+      "/images/rabat-1.jpg",
+      "/images/rabat-2.jpg",
+      "/images/rabat-3.jpg"
+    ],
+    "attractions": [
+      "Hassan Tower",
+      "Kasbah of the Udayas",
+      "Chellah Necropolis",
+      "Mausoleum of Mohammed V"
+    ],
+    "hotels": [
+        {
+            "name": "Sofitel Rabat Jardin des Roses",
+            "image": "/images/hotel-rabat.jpg",
+            "location": { "lat": 33.9934, "lng": -6.8336 },
+            "activities": ["Botanical garden walks", "Historical monument tours", "Golfing", "Equestrian riding"]
+        }
+    ]
+  },
+  {
+    "id": "essaouira",
+    "name": "Essaouira",
+    "description": "A beautiful coastal city known for its fortified medina, sea breezes, vibrant art scene, and exceptional seafood.",
+    "images": [
+      "/images/essaouira-1.jpg",
+      "/images/essaouira-2.jpg",
+      "/images/essaouira-3.jpg"
+    ],
+    "attractions": [
+      "Essaouira Citadel (Skala de la Ville)",
+      "The Medina",
+      "Essaouira Beach",
+      "Vibrant Port Activity"
+    ],
+    "hotels": [
+        {
+            "name": "Heure Bleue Palais",
+            "image": "/images/hotel-essaouira.jpg",
+            "location": { "lat": 31.5126, "lng": -9.7681 },
+            "activities": ["Windsurfing", "Kitesurfing", "Seafood culinary tours", "Argan oil cooperative visits"]
+        }
+    ]
+  },
+  {
+    "id": "sale",
+    "name": "Sale",
+    "description": "Located on the right bank of the Bou Regreg river opposite Rabat, Salé is a deeply historic city famous for its preserved great mosque, pirate legacy, and traditional arts.",
+    "images": [
+      "/images/sale-1.jpg",
+      "/images/sale-2.jpg",
+      "/images/sale-3.jpg"
+    ],
+    "attractions": [
+      "Bab el-Mrissa",
+      "Salé Grand Mosque",
+      "Marina Bouregreg",
+      "Salé Medina"
+    ],
+    "hotels": [
+        {
+            "name": "Dawliz Resort & Spa",
+            "image": "/images/hotel-sale.jpg",
+            "location": { "lat": 34.0321, "lng": -6.8225 },
+            "activities": ["Marina walks", "Spa & Wellness", "River boat trips", "Historic site touring"]
+        }
+    ]
+  }
+]
